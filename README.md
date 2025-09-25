@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm [Shreya]👋
 
-<!--
-**Shreya-CloudDev/Shreya-CloudDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Cloud & DevOps Engineer | B.Tech CSE Student**
 
-Here are some ideas to get you started:
+- 🔭 Currently learning: AWS, Linux, Bash Scripting
+- 🌱 Building: Cloud automation projects
+- 📫 How to reach me: [https://www.linkedin.com/in/shreya-kumari-ba181a26a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app]
+- ⚡ Fun fact: I can automate servers with Bash scripts!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Skills
+- **Cloud:** AWS, Linux Administration
+- **Scripting:** Bash
+- **Tools:** Git, GitHub
+
+## 📌 Projects Coming Soon!
+- AWS 3-Tier Architecture
+- Linux Server Monitoring Script
+- CI/CD Pipeline
